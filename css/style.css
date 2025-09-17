@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #F2ECDF;
+}
+
+.itens{
+   gap: 110px;
+   margin-left: 5px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo {
+    width: 150px;
+    height: 100px;
+}
+
+
+.textobaixo{
+    margin-top: 750px;
+}
+
+ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    align-items: center;
+    margin-right: 80px;
+    font-size: larger;
+    color: brown;
+}
+section{
+
+    background: url(../img/italia.png) no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.italia, .vinho, .titulo{
+    width: 300px;
+    height: auto;
+}
+
+.titulo{
+    text-align: center;
+}
+
+.container-images{
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    height: 90dvh;
+    gap: 60px;
+}
+.title{
+    display: flex;
+    justify-content:center;
+    font-size: xx-large;
+    margin-top: 70px;
+}
+h2{
+    text-align: center;
+    margin-top: 20px;
+    color: brown;
+}
+h3{
+    text-align: center;
+    margin-top: 10px;
+    color: brown;
+}
+p{
+    text-align: center;
+    font-size: larger;
+}
+
+.textobaixo{
+    color: white;
+    margin-top: 100px;
+}
+
+img{
+    width: 90%;
+    margin-inline: 10px;
+    height: 210px;
+    padding-top: 20px;
+    padding-left: 30px;
+}
+
+.red{
+    display: flex;
+    background-image: url('../img/red.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 50dvh;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    height: 350px;
+}
+
